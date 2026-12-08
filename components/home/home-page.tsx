@@ -10,21 +10,21 @@ import './home-page.css';
 
 const covers = [
   {
-    src: 'https://old.elytra.dev/thinking-in-minecraft/assets/cover/tim-1.jpg',
+    src: '/images/covers/tim-1.webp',
     alt: '《Minecraft 设计思想》卷一封面',
     href: '/history',
     label: '阅读卷一：历史与商业',
     tilt: '-6',
   },
   {
-    src: 'https://old.elytra.dev/thinking-in-minecraft/assets/cover/tim-2.jpg',
+    src: '/images/covers/tim-2.webp',
     alt: '《Minecraft 设计思想》卷二封面',
     href: '/design',
     label: '阅读卷二：游戏设计',
     tilt: '0',
   },
   {
-    src: 'https://old.elytra.dev/thinking-in-minecraft/assets/cover/tim-3.jpg',
+    src: '/images/covers/tim-3.webp',
     alt: '《Minecraft 设计思想》卷三封面',
     href: '/impl',
     label: '阅读卷三：技术实现',
@@ -163,8 +163,8 @@ export function HomePage() {
               <img
                 src={cover.src}
                 alt={cover.alt}
-                width={90}
-                height={128}
+                width={362}
+                height={512}
                 className="h-28 w-auto rounded-sm shadow-lg shadow-black/40 sm:h-32"
               />
             </Link>
